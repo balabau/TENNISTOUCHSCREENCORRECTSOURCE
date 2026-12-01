@@ -1,3 +1,10 @@
+@font-face {
+    font-family: 'pawhammer';
+    src: url('./assets/fonts/PawHammer.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+  }
 :root {
   --text: #6b6375;
   --text-h: #08060d;
@@ -15,7 +22,8 @@
   --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
-  font: 18px/145% var(--sans);
+  /*font: 18px/145% var(--sans);*/
+  font-family: "pawhammer", sans-serif;
   letter-spacing: 0.18px;
   color-scheme: light dark;
   color: var(--text);
