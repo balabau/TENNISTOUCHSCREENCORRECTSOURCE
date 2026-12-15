@@ -1,5 +1,32 @@
-body {
+/*body {
   margin: 0;
+  background-image: url("");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}*/
+
+.court-club-page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.court-club-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("./assets/courtClubImgs/_MCC2269.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.35;
+  z-index: 0;
+}
+
+.court-club-page > * {
+  position: relative;
+  z-index: 1;
 }
 
 /* Entire screen split in half */
@@ -23,18 +50,32 @@ body {
 
 
 /* Large image */
-.large-image {
+.large-image-frame {
   width: 80%;
-  min-height: 80vh;
+  margin-top: 40px;
+  border-radius: 32px;
+  overflow: hidden;
+  background: transparent;
+}
 
-  object-fit: contain;
+.large-image {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 /* Small image */
-.small-image {
+.small-image-frame {
   width: clamp(150px, 30vw, 300px);
-  height: auto;
-  padding-top: 60px; 
+  margin-top: 60px;
+  border-radius: 32px;
+  overflow: hidden;
+  background: transparent;
+}
 
+.small-image {
+  width: 100%;
+  height: auto;
   object-fit: contain;
+  display: block;
 }
